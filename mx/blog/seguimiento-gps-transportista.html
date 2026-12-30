@@ -33,7 +33,7 @@
     "@type": "BlogPosting",
     "headline": "¿GPS o seguimiento por WhatsApp para monitorear embarques? Cómo se combinan en México",
     "datePublished": "2026-10-30",
-    "dateModified": "2026-11-27",
+    "dateModified": "2026-12-30",
     "inLanguage": "es-MX",
     "mainEntityOfPage": "https://quelion.ai/mx/blog/seguimiento-gps-transportista",
     "author": {
@@ -143,6 +143,36 @@
       color: var(--text-primary);
       margin: 48px 0 16px;
       line-height: 1.4;
+    }
+    .post-body .gps-question {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.45;
+      margin: 28px 0 12px;
+    }
+    .gps-checks caption {
+      text-align: left;
+      padding-bottom: 12px;
+      line-height: 1.5;
+    }
+    @media (max-width: 740px) {
+      .table-wrap .gps-checks { min-width: 0; }
+      .gps-checks caption, .gps-checks tbody, .gps-checks tr { display: block; }
+      .gps-checks thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+      .gps-checks tr { border-top: 1px solid var(--border-hairline); padding: 12px 0; }
+      .table-wrap .gps-checks tbody th, .table-wrap .gps-checks td {
+        display: block;
+        border: none;
+        padding: 3px 0;
+        font-size: 14px;
+      }
+      .gps-checks td:last-child::before { content: "Si algo falla · "; font-weight: 600; }
     }
     .post-body h2:first-child { margin-top: 0; }
     .post-body p {
@@ -313,7 +343,7 @@
         ¿GPS o seguimiento por WhatsApp para monitorear embarques? Cómo se combinan en México
       </h1>
       <div class="post-meta-row">
-        <span>Actualizado el 27 Nov 2026</span>
+        <span>Actualizado el 30 Dic 2026</span>
         <span>7 min de lectura</span>
         <span>Por el Equipo Quelion</span>
       </div>
@@ -333,6 +363,63 @@
         Ruta, el agente de IA de Quelion, los combina en México: lee la cuenta espejo, le pregunta al
         operador solo cuando algo no cuadra y le avisa y le marca a tu equipo cuando nadie lo aclara, para
         que te enteres antes que tu cliente.
+      </p>
+
+      <h2 id="cuenta-espejo-gps">¿Qué es una cuenta espejo GPS y qué pedirle al transportista?</h2>
+      <p>
+        Una cuenta espejo GPS es un acceso de consulta que la línea transportista puede habilitar
+        para que tu equipo de tráfico vea la ubicación de las unidades autorizadas. Los datos disponibles,
+        la frecuencia de actualización y la vigencia del acceso dependen del proveedor y de los permisos acordados.
+      </p>
+      <p>Antes de usar esa posición para informar al cliente, revisa cuatro puntos.</p>
+      <div class="table-wrap">
+        <table class="comparison-table gps-checks">
+          <caption>Comprobaciones al recibir el acceso de una línea subcontratada</caption>
+          <thead>
+            <tr>
+              <th scope="col">Qué revisar</th>
+              <th scope="col">Cómo comprobarlo</th>
+              <th scope="col">Si algo falla</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Unidad</th>
+              <td>Compara el número económico del viaje con el del mapa.</td>
+              <td>Pregunta si hubo un cambio de unidad.</td>
+            </tr>
+            <tr>
+              <th scope="row">Última señal</th>
+              <td>Lee la fecha, la hora y la zona horaria de la posición.</td>
+              <td>Conserva esa hora y pide confirmación a tráfico.</td>
+            </tr>
+            <tr>
+              <th scope="row">Permisos</th>
+              <td>Comprueba qué vehículos y eventos puedes consultar.</td>
+              <td>Solicita acceso limitado a la operación.</td>
+            </tr>
+            <tr>
+              <th scope="row">Vigencia</th>
+              <td>Confirma hasta cuándo estará disponible la consulta.</td>
+              <td>Acuerda quién retirará el acceso al cierre del servicio.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Mensaje para pedir la cuenta espejo a la línea</strong></p>
+      <p>
+        «Para el viaje [folio], ¿pueden habilitar acceso de consulta a la unidad [número] durante el servicio?
+        Indiquen cada cuánto se actualiza la posición y con quién podemos revisar una interrupción de la señal».
+      </p>
+      <p>
+        Usa el mecanismo de acceso del proveedor. Evita compartir contraseñas de administrador por chat.
+      </p>
+      <h3 class="gps-question">La unidad aparece en destino. ¿Ya empezó la descarga?</h3>
+      <p>
+        Imagina que son las 14:45 y la última posición en el patio es de las 14:10.
+        Han pasado 35 minutos desde esa señal. Para distinguir entre espera, maniobra y salida,
+        consulta a tráfico o pide al operador que responda cuando esté detenido y sea seguro hacerlo.
+        Mientras tanto, informa la hora de la última posición y deja la descarga pendiente de confirmación.
       </p>
 
       <h2>Qué ve el GPS y qué confirma el operador por WhatsApp</h2>

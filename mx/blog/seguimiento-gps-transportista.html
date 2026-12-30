@@ -144,6 +144,36 @@
       margin: 48px 0 16px;
       line-height: 1.4;
     }
+    .post-body .gps-question {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.45;
+      margin: 28px 0 12px;
+    }
+    .gps-checks caption {
+      text-align: left;
+      padding-bottom: 12px;
+      line-height: 1.5;
+    }
+    @media (max-width: 740px) {
+      .table-wrap .gps-checks { min-width: 0; }
+      .gps-checks caption, .gps-checks tbody, .gps-checks tr { display: block; }
+      .gps-checks thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+      .gps-checks tr { border-top: 1px solid var(--border-hairline); padding: 12px 0; }
+      .table-wrap .gps-checks tbody th, .table-wrap .gps-checks td {
+        display: block;
+        border: none;
+        padding: 3px 0;
+        font-size: 14px;
+      }
+      .gps-checks td:last-child::before { content: "Si algo falla · "; font-weight: 600; }
+    }
     .post-body h2:first-child { margin-top: 0; }
     .post-body p {
       font-size: 15px;
@@ -343,7 +373,7 @@
       </p>
       <p>Antes de usar esa posición para informar al cliente, revisa cuatro puntos.</p>
       <div class="table-wrap">
-        <table class="comparison-table">
+        <table class="comparison-table gps-checks">
           <caption>Comprobaciones al recibir el acceso de una línea subcontratada</caption>
           <thead>
             <tr>
@@ -384,7 +414,7 @@
       <p>
         Usa el mecanismo de acceso del proveedor. Evita compartir contraseñas de administrador por chat.
       </p>
-      <h3>La unidad aparece en destino. ¿Ya empezó la descarga?</h3>
+      <h3 class="gps-question">La unidad aparece en destino. ¿Ya empezó la descarga?</h3>
       <p>
         Imagina que son las 14:45 y la última posición en el patio es de las 14:10.
         Han pasado 35 minutos desde esa señal. Para distinguir entre espera, maniobra y salida,
